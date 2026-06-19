@@ -1,0 +1,61 @@
+N;Nom et prenom;Organisation / espace / enchainement;R.AV;R.AR;RV.S;RV.D;Attitude;Difficulte A;Difficulte B;Difficulte C;Observations
+1;Aya;D1;D2;D1;D0;D1;D2;4;3;1;Bon engagement mais renversement a securiser
+2;Meryem;D2;D2;D1;D1;D1;D2;5;4;2;Enchainement assez fluide
+3;Assia;D0;D1;D0;D0;D0;D1;2;1;0;Besoin de reperes et de parade
+4;Imane;D3;D3;D2;D2;D2;D3;8;7;5;Tres bonne maitrise generale
+5;Walid;D2;D1;D2;D0;D1;D1;4;3;1;Blocage sur les inversions
+6;Youssef;D1;D1;D0;D0;D0;D1;3;2;0;Roule avec hesitation
+7;Lina;D2;D2;D2;D1;D1;D2;6;5;3;Bonne attitude corporelle
+8;Sara;D1;D2;D1;D1;D0;D1;4;4;1;Manque de continuite
+9;Adam;D0;D1;D0;D0;D0;D0;2;1;0;Priorite aux fondamentaux
+10;Nour;D3;D2;D2;D2;D1;D3;7;6;4;Peut approfondir les liaisons
+11;Omar;D2;D3;D2;D1;D1;D2;6;5;2;Roulement avant solide
+12;Hiba;D1;D1;D1;D0;D0;D1;3;2;1;Besoin de gainage
+13;Amine;D2;D2;D1;D1;D1;D2;5;5;3;Progression reguliere
+14;Salma;D3;D3;D3;D2;D2;D3;9;8;6;Profil avance
+15;Mehdi;D1;D2;D1;D0;D1;D1;4;3;1;Rythme irregulier
+16;Kenza;D0;D0;D0;D0;D0;D1;1;1;0;Grande apprehension
+17;Rayan;D2;D2;D2;D1;D2;D2;6;6;3;Bon potentiel
+18;Ikram;D1;D1;D1;D1;D0;D1;3;3;1;Aider sur placement des mains
+19;Anas;D3;D2;D3;D2;D2;D2;8;7;5;Bonne coordination
+20;Malak;D2;D1;D2;D1;D1;D2;5;4;2;Doit stabiliser les receptions
+21;Ilyas;D0;D1;D0;D0;D0;D0;2;1;0;Difficulte a enchainer
+22;Rim;D2;D2;D1;D1;D1;D2;5;5;3;Bonne occupation de l espace
+23;Hamza;D1;D1;D0;D0;D1;D1;3;2;1;Travail roulement arriere
+24;Yasmine;D3;D3;D2;D2;D3;D3;9;8;7;Tres autonome
+25;Reda;D2;D1;D1;D0;D1;D1;4;3;2;Besoin de renforcer le gainage
+26;Sofia;D1;D2;D1;D1;D1;D2;5;4;2;En progres
+27;Bilal;D0;D1;D0;D0;D0;D1;2;2;0;A securiser avant complexite
+28;Chaimae;D2;D3;D2;D1;D2;D2;7;6;4;Bonne fluidite
+29;Karim;D1;D1;D1;D0;D0;D1;3;3;1;Manque de confiance
+30;Zineb;D3;D2;D2;D2;D2;D3;8;7;5;Peut aider les pairs
+31;Nadir;D1;D1;D1;D0;D1;D1;3;2;1;Besoin de stabiliser les appuis
+32;Leila;D2;D2;D2;D1;D2;D2;6;5;3;Bonne regularite
+33;Samir;D0;D1;D0;D0;D0;D1;2;1;0;Travail en securite prioritaire
+34;Maha;D3;D2;D2;D2;D2;D3;8;7;5;Enchainement ambitieux
+35;Hicham;D1;D2;D1;D0;D0;D1;3;3;1;Apprehension au renversement
+36;Dina;D2;D2;D1;D1;D1;D2;5;5;2;Bonne ecoute des consignes
+37;Mouad;D0;D0;D1;D0;D0;D0;1;1;0;Debutant complet
+38;Jihane;D2;D3;D2;D1;D1;D2;6;5;3;Rythme correct
+39;Taha;D1;D1;D0;D0;D1;D1;3;2;1;Roulement arriere difficile
+40;Farah;D3;D3;D3;D2;D2;D3;9;8;6;Tres bon controle
+41;Said;D2;D1;D1;D1;D0;D1;4;3;1;Doit ameliorer la fluidite
+42;Nisrine;D1;D2;D1;D1;D1;D2;5;4;2;Progression visible
+43;Adil;D0;D1;D0;D0;D0;D0;2;1;0;A travailler en atelier facilite
+44;Houda;D2;D2;D2;D2;D1;D2;7;6;4;Bonne maitrise intermediaire
+45;Badr;D1;D1;D1;D0;D1;D1;3;3;1;Besoin de repetitions guidees
+46;Rania;D3;D2;D3;D2;D2;D3;8;7;5;Autonome et precise
+47;Ismail;D2;D2;D1;D1;D0;D1;5;4;2;Manque de gainage dynamique
+48;Mina;D1;D1;D0;D0;D0;D1;2;2;0;Doit oser les elements simples
+49;Soufiane;D2;D3;D2;D1;D2;D2;7;6;3;Bon roulement avant
+50;Amina;D3;D3;D2;D2;D2;D3;8;8;6;Peut complexifier le projet
+51;Yassir;D0;D1;D0;D0;D0;D0;2;1;0;Besoin de confiance et parade
+52;Mouna;D2;D2;D2;D1;D1;D2;6;5;3;Enchainement stable
+53;Zakaria;D1;D2;D1;D0;D1;D1;4;3;1;Travail reception
+54;Loubna;D3;D2;D2;D2;D3;D3;9;8;7;Excellente attitude
+55;Nabil;D1;D1;D0;D0;D0;D1;3;2;0;Renversement tres fragile
+56;Ayae;D2;D2;D1;D1;D1;D2;5;5;2;Bonne participation
+57;Rachid;D0;D0;D1;D0;D0;D0;1;1;0;Necessite un parcours simple
+58;Hajar;D2;D3;D2;D2;D1;D2;7;6;4;Bonne exploitation de l espace
+59;Marouane;D1;D1;D1;D0;D1;D1;3;3;1;Consolider les bases
+60;Sanae;D3;D3;D3;D2;D2;D3;9;8;6;Profil avance et autonome
